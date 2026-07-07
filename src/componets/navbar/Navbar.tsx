@@ -6,11 +6,11 @@ function Navbar() {
             			   bg-[#50d71e] text-white'>
 
                 <div className="container flex justify-between mx-8 font-bold text-2xl">
-                      <Link to='/home' className="text-2xl font-bold">Droga Já</Link>
-                    
+                    <Link to='/home' className="text-2xl font-bold">Droga Já</Link>
+
                     <div className='flex gap-4'>
-                        <Link to='/categoria' className="text-2xl font-bold">Categorias</Link>
-                        
+                        <Link to='/categorias' className='hover:underline text-2xl font-bold'>Categorias</Link>
+                        <Link to='/cadastrarcategoria' className='hover:underline text-2xl font-bold'>Cadastrar Categorias</Link>
                     </div>
                 </div>
             </div>

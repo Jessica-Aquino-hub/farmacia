@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom"
 
 function Home() {
     return (
@@ -16,7 +17,7 @@ function Home() {
                             <div className='rounded text-white
                                             border-white border-solid border-1 py-2 px-4'
                             >
-                                Ir para  Categorias
+                                <Link to='/categorias' className=' text-2xl font-bold'>Ir para Categorias</Link>
                             </div>
                         </div>
                     </div>
